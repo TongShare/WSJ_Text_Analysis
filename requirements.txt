@@ -1,0 +1,10 @@
+numpy>=1.24,<3
+pandas>=2.0,<3
+tomotopy>=0.12
+spacy>=3.7,<4
+nltk>=3.8,<4
+openpyxl>=3.1,<4
+flashtext>=2.7
+tqdm>=4.64
+gensim>=4.3.3,<5
+pyahocorasick>=2.1,<3
